@@ -54,5 +54,5 @@ This template protects both local commits (via `.pre-commit-config.yaml`) and re
 
 ---
 
-**Last updated:** 2026-11-15  
+**Last updated:** 2026-11-23
 **© Martian0612**
