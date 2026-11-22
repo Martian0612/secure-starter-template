@@ -42,6 +42,12 @@ A lightweight GitHub starter template configured with baseline `.gitignore` rule
 
 ---
 
+## Contributing
+
+Feedback, feature ideas, and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for branch naming conventions, suggested security improvements, and how to contribute.
+
+---
+
 ## 🔒 Defense-in-Depth Recommendation
 
 This template protects both local commits (via `.pre-commit-config.yaml`) and remote pushes (via GitHub Actions). For machine-wide protection across all repositories, pair this setup with a global `.gitignore_global` and a global `core.hooksPath` configuration.
